@@ -2,12 +2,12 @@
 
 // Oscar's message function.
 // Message format: NPM | Full Name | Message
-void oscar() {
-    puts("0006347853 | Oscar Oscar | Just you wait");
+void alvaro() {
+    printf("2506555855 | Alvaro Sultan Anwar | Good girl~");
 }
 
 int main() {
-    oscar();
+    alvaro();
 
     // Call your function after this.
 
