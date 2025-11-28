@@ -10,6 +10,7 @@ int main() {
     Aqeel();
 
     // Call your function after this.
+    //AKU NAK BALEEKKK
 
 
 
